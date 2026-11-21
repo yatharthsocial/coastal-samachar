@@ -29,7 +29,8 @@ faqs:
 | 2018 | **Pranshula Prashanth** | **624** | English Medium · **2nd in Karnataka**, 1st in district |
 | 2017 | Deeksha M N | 623 | English Medium |
 | 2017 | Akash M Nairi | 623 | English Medium |
-| 2026 | Shadhvi P V | 622 | Alva's School, Moodbidri |
+| 2026 | Sadhvi P V | 622 | Alva's High School · 2026 topper |
+| 2026 | Prithviraj Reddy | 621 | Alva's High School |
 | 2018 | Lavanya Shahapura | 622 | English Medium · 3rd in district |
 | 2017 | Vishma Heggade | 622 | English Medium |
 | 2017 | Laxmi Ishwara Nagathane | 621 | Kannada Medium |
@@ -53,7 +54,7 @@ The school reported **100% results** in each of its first five batches, with top
 
 ### 2026
 
-**Shadhvi P V** of Alva's School, Moodbidri, scored **622**, as Dakshina Kannada topped the state with a **98.40%** pass rate. [Read more](/news/alvas-school-sslc-2026-result).
+Alva's High School recorded a **100% result**, with **75 students above 600**. **Sadhvi P V** topped with **622**, followed by **Prithviraj Reddy (621)**, as Dakshina Kannada topped the state with a **98.40%** pass rate. [Full SSLC 2026 results](/news/alvas-high-school-sslc-2026-100-percent-75-above-600).
 
 ## What drives the results
 

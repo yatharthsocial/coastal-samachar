@@ -20,6 +20,8 @@ faqs:
     a: "The Karnataka SSLC 2026 results were announced on Thursday, 23 April 2026."
 ---
 
+> **Update:** Alva's High School recorded a **100% result** in SSLC 2026, with **75 students above 600**. [See the full results](/news/alvas-high-school-sslc-2026-100-percent-75-above-600).
+
 **Shadhvi P V** of Alva's School, Moodbidri, scored **622 out of 625** in the SSLC 2026 examinations, [Mangalore Today reported](https://www.mangaloretoday.com/main/SSLC-2026-results-Dakshina-Kannada-tops-Karnataka-with-98-40-Udupi-student-scores-perfect-625.html).
 
 The results were announced on Thursday, 23 April. **Dakshina Kannada** finished first in the state with a pass percentage of **98.40%**.

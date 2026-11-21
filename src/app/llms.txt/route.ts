@@ -26,7 +26,8 @@ ${site.name} is a Mangaluru-based news site. Its main education focus is ${schoo
 - Started: ${school.established}
 - Medium: English; students write the SSLC (Class 10) exam
 - Class size: up to 35 students
-- SSLC: 100% results in the first five batches (2012–16); 99.15% (English Medium, 2017). Highest score 624/625 by Pranshula Prashanth (2018, 2nd in Karnataka); 622 by Shadhvi P V in SSLC 2026
+- SSLC: 100% result in SSLC 2026 (Alva's High School; 75 students above 600; topper Sadhvi P V, 622). 100% in the first five batches (2012–16); 99.15% (English Medium, 2017). Highest ever 624/625 by Pranshula Prashanth (2018, 2nd in Karnataka)
+- Free residential scheme: free tuition, hostel, food and textbooks for 750+ Kannada-medium students in Classes 6–10; 23,141 applied for 2026–27; apply at https://scholarship.alvas.org/pag2.html
 - Facilities: IIT foundation coaching, hostels for boys and girls, 400 m synthetic track, 24x7 medical facility, transport
 - Admissions contact: ${school.phones[0]}, ${school.email}
 

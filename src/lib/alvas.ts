@@ -29,7 +29,7 @@ export const school = {
 
 export const highlights = [
   { value: "624/625", label: "Best SSLC score (State rank 2)" },
-  { value: "100%", label: "SSLC results, first 5 batches" },
+  { value: "100%", label: "SSLC result 2026" },
   { value: "26 medals", label: "State U-17 athletics champions" },
   { value: "35", label: "Max. students per class" },
 ];
@@ -45,8 +45,8 @@ export const achievements = [
   {
     area: "SSLC",
     value: "624 / 625",
-    text: "Highest Alva's SSLC score: Pranshula Prashanth, 2nd in Karnataka. 622 in SSLC 2026.",
-    href: "/news/alvas-sslc-toppers-highest-scores",
+    text: "Best ever: Pranshula Prashanth, 2nd in Karnataka. SSLC 2026: 100% result, 75 above 600.",
+    href: "/news/alvas-high-school-sslc-2026-100-percent-75-above-600",
   },
   {
     area: "CBSE Class 10",
@@ -91,7 +91,8 @@ export const sslcToppers = [
   { year: "2018", name: "Pranshula Prashanth", marks: 624, note: "English Medium · 2nd in Karnataka, 1st in district" },
   { year: "2017", name: "Deeksha M N", marks: 623, note: "English Medium" },
   { year: "2017", name: "Akash M Nairi", marks: 623, note: "English Medium" },
-  { year: "2026", name: "Shadhvi P V", marks: 622, note: "Alva's School, Moodbidri" },
+  { year: "2026", name: "Sadhvi P V", marks: 622, note: "Alva's High School · 1st at Alva's in 2026" },
+  { year: "2026", name: "Prithviraj Reddy", marks: 621, note: "Alva's High School" },
   { year: "2018", name: "Lavanya Shahapura", marks: 622, note: "English Medium · 3rd in district" },
   { year: "2017", name: "Laxmi Ishwara Nagathane", marks: 621, note: "Kannada Medium" },
   { year: "2018", name: "Sudhanva Nadigere", marks: 619, note: "Kannada Medium" },
@@ -128,7 +129,7 @@ export const faqs = [
   },
   {
     q: "What are the SSLC results of Alva's English Medium High School?",
-    a: "The school reported 100% results for its first five SSLC batches (2012–16), and 99.15% for the English Medium High School in 2017. Its highest score is 624/625 (2018), and in SSLC 2026 Shadhvi P V of Alva's School, Moodbidri, scored 622.",
+    a: "Alva's High School recorded a 100% result in SSLC 2026, with 75 students above 600 out of 625. The school also reported 100% for its first five batches (2012–16); in 2017 the English Medium High School recorded 99.15%. Its highest score is 624/625 (2018), and Sadhvi P V topped 2026 with 622.",
   },
   {
     q: "What is the highest SSLC score at Alva's English Medium High School?",
@@ -137,6 +138,10 @@ export const faqs = [
   {
     q: "What did Alva's School achieve in sports in 2026?",
     a: "At the State-level Under-17 Athletics Championship 2026 at Kanteerava Stadium, Bengaluru (1–3 November), Alva's School, Moodubidire, won 26 medals (11 gold, 8 silver, 7 bronze), the overall championship and both boys' and girls' team titles. 12 athletes qualified for the national school championship.",
+  },
+  {
+    q: "Does Alva's have a free residential school?",
+    a: "Yes. Alva's Education Foundation gives free tuition, hostel stay, food and textbooks to over 750 Kannada-medium students in Classes 6–10 in Moodbidri, selected through an entrance test. For 2026–27, 23,141 students applied. Applications are made online at scholarship.alvas.org, usually from December.",
   },
   {
     q: "How many students are there in each class?",
