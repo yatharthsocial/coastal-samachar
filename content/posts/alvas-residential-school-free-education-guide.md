@@ -2,6 +2,7 @@
 title: "Alva's Residential School, Moodbidri: Free Education, Hostel and Meals for 750+ Students — How to Get In"
 excerpt: "Alva's Education Foundation gives over 750 Kannada-medium students in Classes 6–10 free schooling, hostel stay, food and textbooks. Here is how the scheme works and how families can apply for 2027–28."
 date: 2026-11-21T11:30:00+05:30
+updated: 2026-11-23T11:00:00+05:30
 category: Education
 tags: [alvas-residential-school, alvas-school, alvas-free-education, hostel, admissions, moodbidri, kannada-medium]
 image: /images/news/alvas-dining-hall.jpg
@@ -36,7 +37,7 @@ Alva's Education Foundation runs a **free residential programme** in its **Kanna
 - **Food**
 - **Textbooks**
 
-More than **750 students** in **Classes 6 to 10** currently study under the scheme, and **1,862 students** have already completed Class 10 through it, [Vartha Bharati reported](https://www.varthabharati.in/dakshinakannada/--2116029). Alva's says it spends about **₹1.3 lakh per student a year** — over **₹10 crore a year** in all.
+More than **750 students** in **Classes 6 to 10** currently study under the scheme, and **1,862 students** have already completed Class 10 through it, [Vartha Bharati reported](https://www.varthabharati.in/dakshinakannada/--2116029), putting the cost at about **₹1.3 lakh per student a year** — over **₹10 crore a year** in all. Alva's [official website](https://alvas.org/aef/) says the foundation spends **more than ₹8 crore every year** to run the school free of cost, and that "no influence or recommendation is required". Read [the Alva's Adoption Scheme explained](/news/alvas-adoption-scheme-free-residential-education-explained).
 
 ## How popular is it?
 

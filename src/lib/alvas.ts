@@ -141,7 +141,7 @@ export const faqs = [
   },
   {
     q: "Does Alva's have a free residential school?",
-    a: "Yes. Alva's Education Foundation gives free tuition, hostel stay, food and textbooks to over 750 Kannada-medium students in Classes 6–10 in Moodbidri, selected through an entrance test. For 2026–27, 23,141 students applied. Applications are made online at scholarship.alvas.org, usually from December.",
+    a: "Yes. Under its Adoption Scheme, Alva's Education Foundation gives free tuition, hostel stay, food and textbooks to over 750 Kannada-medium students in Classes 6–10 in Moodbidri, selected on merit through an entrance test — no recommendation is required. The foundation says it spends more than ₹8 crore a year on the school. For 2026–27, 23,141 students applied. Applications are made online at scholarship.alvas.org, usually from December.",
   },
   {
     q: "How many students are there in each class?",
