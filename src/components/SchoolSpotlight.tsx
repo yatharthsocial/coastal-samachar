@@ -21,7 +21,7 @@ export function SchoolSpotlight() {
       </div>
       <div className="flex flex-col justify-center gap-5 p-7 sm:p-10">
         <div>
-          <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-white/50">Moodbidri · Since 2011</p>
+          <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-white/50">Moodbidri, near Mangaluru · Since 2011</p>
           <h2 className="mt-2 text-[26px] font-bold leading-tight sm:text-[32px]">{school.name}</h2>
           <p className="mt-3 text-[14.5px] leading-relaxed text-white/65">
             SSLC toppers up to 624/625, state U-17 athletics champions 2026, classes of 35, IIT foundation coaching and hostels — on the Alva&apos;s

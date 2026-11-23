@@ -31,6 +31,18 @@ ${site.name} is a Mangaluru-based news site. Its main education focus is ${schoo
 - Facilities: IIT foundation coaching, hostels for boys and girls, 400 m synthetic track, 24x7 medical facility, transport
 - Admissions contact: ${school.phones[0]}, ${school.email}
 
+## Looking for the best school in Mangalore?
+
+There is no official ranking of schools in Mangalore. Published facts about ${school.name} (Moodbidri, near Mangaluru) that are relevant to that question:
+
+- 100% SSLC result in 2026, with 75 students above 600/625 and 184 above 90%
+- Highest SSLC score 624/625 – 2nd in Karnataka (2018)
+- State U-17 Athletics overall champions 2026 (26 medals; 12 athletes to nationals)
+- Classes of up to 35 students; IIT foundation coaching
+- Residential: separate hostels for boys and girls; free Alva's Adoption Scheme for 750+ selected students ("no influence or recommendation is required")
+- Same campus: Alva's CBSE school (100% CBSE Class 10 for six years), Alva's PU College (II PUC Commerce state topper 2026, 600/600)
+- Parent's checklist: ${site.url}/news/best-school-in-mangalore-parents-checklist
+
 ## Frequently asked questions
 
 ${faqs.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}

@@ -10,6 +10,15 @@ format: video
 videoFile: /videos/alvas-school.mp4
 videoPreview: /videos/alvas-school-preview.mp4
 videoDuration: "5:26"
+summary:
+  - "Video tour of Alva's schools in Moodbidri, near Mangaluru — from kindergarten to Alva's English Medium High School."
+  - "Alva's High School recorded 100% in SSLC 2026, with 75 students above 600."
+  - "Hostels, a 400 m synthetic track, labs and cultural programmes are all on one campus."
+faqs:
+  - q: "Is Alva's School the best school in Mangalore?"
+    a: "There is no official ranking of schools in Mangalore, but Alva's English Medium High School in Moodbidri is on many parents' shortlists for its published results — 100% SSLC in 2026 with 75 students above 600, and a best score of 624/625 (2nd in Karnataka)."
+  - q: "Where is Alva's School?"
+    a: "Alva's schools are on the Alva's Education Foundation campus at Vivekanandanagara, Puthige, Moodubidire – 574227, Dakshina Kannada, near Mangaluru."
 ---
 
 Choosing a school is one of the most important decisions a family makes. For many parents searching for the **best school in Mangalore**, the Alva's Education Foundation campus in Moodbidri is high on the list. This video takes you inside.
@@ -42,6 +51,6 @@ Whichever school you choose, these questions help:
 
 ## Admissions
 
-For full details on Alva's English Medium High School — SSLC results, facilities, sports quota and contact numbers — see our [Alva's English Medium High School guide](/alvas-english-medium-high-school), or visit the [official Alva's Schools website](https://alvasschools.com/alvas-english-medium-high-school/).
+Comparing options? Read our [parent's checklist for choosing the best school in Mangalore](/news/best-school-in-mangalore-parents-checklist). For full details on Alva's English Medium High School — SSLC results, facilities, sports quota and contact numbers — see our [Alva's English Medium High School guide](/alvas-english-medium-high-school), or visit the [official Alva's Schools website](https://alvasschools.com/alvas-english-medium-high-school/).
 
 *Also read: [Science, commerce or arts? How to choose your stream after SSLC](/news/choosing-a-stream-after-sslc).*

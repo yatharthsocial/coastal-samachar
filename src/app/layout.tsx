@@ -57,7 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             logo: { "@type": "ImageObject", url: `${site.url}/logo.png` },
             email: site.email,
             areaServed: ["Mangaluru", "Moodbidri", "Udupi", "Dakshina Kannada", "Karnataka"],
-            knowsAbout: ["Alva's English Medium High School", "SSLC results", "II PUC results", "Alva's Nudisiri", "Coastal Karnataka news"],
+            knowsAbout: ["Best schools in Mangalore", "Alva's English Medium High School", "Residential schools in Karnataka", "SSLC results", "II PUC results", "Alva's Nudisiri", "Coastal Karnataka news"],
           }}
         />
         <a

@@ -16,27 +16,19 @@ import { JsonLd } from "@/components/JsonLd";
 import { PostCard } from "@/components/PostCard";
 import { Reveal } from "@/components/Reveal";
 import { SectionTitle } from "@/components/SectionTitle";
-import { faqs, facilities, highlights, school, sslcHistory, sslcToppers } from "@/lib/alvas";
+import { alternateNames, faqs, facilities, highlights, school, seoKeywords, sslcHistory, sslcToppers } from "@/lib/alvas";
 import { AlvasAchievements } from "@/components/AlvasAchievements";
 import { getAllPosts, toCard } from "@/lib/posts";
 import { site } from "@/lib/site";
 
-const title = "Alva's English Medium High School, Moodbidri – Admissions, SSLC Results & Facilities";
+const title = "Best School in Mangalore? Alva's English Medium High School, Moodbidri – Results, Hostel & Admissions";
 const description =
-  "Alva's English Medium High School, Moodbidri (Alva's Education Foundation): SSLC toppers up to 624/625 (2nd in Karnataka), state U-17 athletics champions 2026, classes of 35, IIT foundation coaching, hostels, sports quota admissions and contact details.";
+  "Looking for the best school in Mangalore? Alva's English Medium High School, Moodbidri: 100% SSLC 2026 (75 students above 600), toppers up to 624/625, State U-17 athletics champions, hostels, free residential scheme, admissions and contacts.";
 
 export const metadata: Metadata = {
   title,
   description,
-  keywords: [
-    "Alva's English Medium High School",
-    "Alva's High School Moodbidri",
-    "Alva's School",
-    "best school in Mangalore",
-    "best high school in Moodbidri",
-    "Alva's SSLC result",
-    "Alva's Education Foundation",
-  ],
+  keywords: seoKeywords,
   alternates: { canonical: school.path },
   openGraph: {
     type: "website",
@@ -63,7 +55,17 @@ export default function AlvasHighSchoolPage() {
               "@type": "HighSchool",
               "@id": `${url}#school`,
               name: school.name,
-              alternateName: school.shortName,
+              alternateName: alternateNames,
+              description,
+              keywords: seoKeywords.join(", "),
+              areaServed: ["Mangaluru", "Moodbidri", "Dakshina Kannada", "Udupi", "Karnataka"],
+              amenityFeature: [
+                "Separate hostels for boys and girls",
+                "400 m synthetic athletics track",
+                "IIT foundation coaching",
+                "24x7 medical facility",
+                "School transport",
+              ].map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),
               url: school.officialUrl,
               image: `${site.url}${school.image}`,
               foundingDate: "2011",
@@ -179,6 +181,45 @@ export default function AlvasHighSchoolPage() {
                 <em>&ldquo;Knowledge is like a garden; if it is not cultivated it cannot be harvested.&rdquo;</em>
               </p>
             </div>
+          </Reveal>
+
+          {/* For people searching "best school in Mangalore" */}
+          <Reveal as="section">
+            <SectionTitle bold="Looking for the best school" light="in Mangalore?" />
+            <div className="overflow-hidden rounded-2xl bg-white">
+              <table className="w-full text-left text-[14px]">
+                <thead>
+                  <tr className="bg-background text-[12px] uppercase tracking-[0.08em] text-muted">
+                    <th className="px-5 py-3 font-semibold">What parents look for</th>
+                    <th className="px-5 py-3 font-semibold">At Alva&apos;s English Medium High School</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    ["Board exam results", "100% SSLC result in 2026; 75 students above 600/625"],
+                    ["Top scorers", "Highest score 624/625 — 2nd in Karnataka (2018)"],
+                    ["Attention for every child", "Classes of up to 35 students; extra coaching when needed"],
+                    ["Competitive exams", "IIT foundation coaching from high school"],
+                    ["Sports", "State U-17 Athletics overall champions 2026; 400 m synthetic track"],
+                    ["Residential option", "Separate hostels for boys and girls; free Adoption Scheme for selected students"],
+                    ["Arts & culture", "Classical and folk arts, music, Nudisiri-Virasat festival"],
+                    ["Path after Class 10", "Alva's PU College — II PUC Commerce state topper 2026 (600/600)"],
+                  ].map(([k, v]) => (
+                    <tr key={k} className="border-t border-line">
+                      <td className="px-5 py-3.5 font-semibold">{k}</td>
+                      <td className="px-5 py-3.5 text-ink-2">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-[13px] text-muted">
+              There is no official ranking of schools in Mangalore. These are published results — read our{" "}
+              <Link href="/news/best-school-in-mangalore-parents-checklist" className="font-semibold text-accent hover:underline">
+                parent&apos;s checklist for choosing the best school in Mangalore
+              </Link>
+              .
+            </p>
           </Reveal>
 
           {/* Achievements */}
@@ -329,7 +370,7 @@ export default function AlvasHighSchoolPage() {
         {/* Sidebar */}
         <aside className="flex flex-col gap-6 lg:sticky lg:top-[90px] lg:self-start">
           <div className="overflow-hidden rounded-2xl bg-white">
-            <Image src={school.image} alt={`${school.name} building, Moodbidri`} width={854} height={398} className="w-full" />
+            <Image src={school.image} alt={`${school.name}, Moodbidri — a top-performing school near Mangalore`} width={854} height={398} className="w-full" />
             <dl className="divide-y divide-line px-6 py-2 text-[13.5px]">
               {[
                 ["Established", school.established],

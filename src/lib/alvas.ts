@@ -27,6 +27,37 @@ export const school = {
   videoPreview: "/videos/alvas-ems-preview.mp4",
 };
 
+/** Search phrases parents use. Used in page metadata and structured data. */
+export const seoKeywords = [
+  "best school in Mangalore",
+  "best school in Mangaluru",
+  "top schools in Mangalore",
+  "best residential school in Mangalore",
+  "best boarding school near Mangalore",
+  "school with hostel near Mangalore",
+  "best school in Moodbidri",
+  "best high school in Dakshina Kannada",
+  "best SSLC school in Karnataka",
+  "best English medium school near Mangalore",
+  "best CBSE school near Mangalore",
+  "free education residential school Karnataka",
+  "Alva's School",
+  "Alva's English Medium High School",
+  "Alva's High School Moodbidri",
+  "Alva's school admission 2027-28",
+  "Alva's school hostel",
+  "Alva's Education Foundation",
+];
+
+/** Other names people search for the school by. */
+export const alternateNames = [
+  "Alva's School",
+  "Alva's High School",
+  "Alva's School Moodbidri",
+  "Alva's School Mangalore",
+  "Alva's English Medium School",
+];
+
 export const highlights = [
   { value: "624/625", label: "Best SSLC score (State rank 2)" },
   { value: "100%", label: "SSLC result 2026" },
@@ -119,6 +150,18 @@ export const sslcHistory = [
 ];
 
 export const faqs = [
+  {
+    q: "Which is the best school in Mangalore?",
+    a: "There is no official ranking of schools in Mangalore. Alva's English Medium High School in Moodbidri, near Mangaluru, is on many parents' shortlists because of its published results: a 100% SSLC result in 2026 with 75 students above 600, a highest score of 624/625 (2nd in Karnataka, 2018), the State U-17 Athletics overall title in 2026, classes of up to 35 students, and hostels on campus.",
+  },
+  {
+    q: "Which is the best residential school near Mangalore?",
+    a: "Alva's Education Foundation in Moodbidri runs residential schooling with separate hostels for boys and girls. Its Kannada Medium school also gives free tuition, hostel, food and textbooks to over 750 students under the Alva's Adoption Scheme, selected on merit with no recommendation needed.",
+  },
+  {
+    q: "Is Alva's a good school?",
+    a: "Alva's schools have strong published results: 100% SSLC in 2026 (75 students above 600), 100% CBSE Class 10 results for six years in a row at Alva's CBSE school, and state titles in athletics. Alva's PU students topped Karnataka in II PUC Commerce (600/600) in 2026.",
+  },
   {
     q: "Where is Alva's English Medium High School?",
     a: "The school is on the Alva's Education Foundation campus at Vivekanandanagara, Puthige, Moodubidire – 574227, Dakshina Kannada, Karnataka, near Mangaluru.",
