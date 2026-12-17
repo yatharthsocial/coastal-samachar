@@ -1,6 +1,7 @@
 ---
-title: "Alva's Vidyarthisiri 2027: Today Is the Last Day to Apply for Student President"
-excerpt: "High school and PU students from Dakshina Kannada, Udupi and Kasaragod can apply until 21 November to preside over Alva's Vidyarthisiri 2027, the student literature and culture conference in Moodbidri."
+title: "Alva's Vidyarthisiri 2027 Student President: How Applications and Selection Worked"
+updated: 2026-12-12T11:15:00+05:30
+excerpt: "Applications closed on 21 November. Alva's Central School student Vishnupriya has been chosen to preside over Alva's Vidyarthisiri 2027, the student literature and culture conference in Moodbidri."
 date: 2026-11-21T11:20:00+05:30
 category: Events
 tags: [alvas-vidyarthisiri, alvas-nudisiri, alvas, students, culture, moodbidri]
@@ -10,10 +11,13 @@ featured: true
 summary:
   - "Alva's Vidyarthisiri 2027 is a student literature and culture conference in Moodbidri, held in January."
   - "High school and PU students from Dakshina Kannada, Udupi and Kasaragod can apply to be its president."
-  - "Deadline: 21 November 2026. Selection is in the last week of November at Alva's Vidyagiri campus."
+  - "Applications closed on 21 November 2026; selection was held in the last week of November at Alva's Vidyagiri campus."
+  - "Vishnupriya of Alva's Central School has been chosen as president."
 faqs:
   - q: "What is Alva's Vidyarthisiri?"
     a: "Alva's Vidyarthisiri is a student literature and culture conference organised by Alva's Shikshana Prathishtana in Moodbidri. In 2027 it is part of Alva's Nudisiri-Virasat, on 8 January."
+  - q: "Who is the president of Alva's Vidyarthisiri 2027?"
+    a: "Vishnupriya, a student of Alva's Central School, Moodbidri. Kannada actor and director T.S. Nagabharana will inaugurate the conference on 8 January 2027."
   - q: "Who can apply to be president of Alva's Vidyarthisiri 2027?"
     a: "High school and PU students from Dakshina Kannada, Udupi and Kasaragod districts with talent in speaking, literature and culture."
   - q: "How is the Vidyarthisiri president selected?"
@@ -22,15 +26,17 @@ faqs:
     a: "Send a certificate from the head of your institution, a self-introduction, your certificates and a contact number by post to the President, Alva's Shikshana Prathishtana, Moodbidri – 574227, or email info@alvas.org. Phone: 94813 26858 / 78929 63154."
 ---
 
-Students who love to speak, write and perform have **until today, 21 November**, to apply to be **president of Alva's Vidyarthisiri 2027** — the student literature and culture conference organised by **Alva's Shikshana Prathishtana**, [Pingara reported](https://pingara.com/kannada-news/call-for-nominations-for-the-post-of-president-of-alvas-vidyathisiri/).
+> **Update, 12 December 2026:** Applications have closed. **Vishnupriya** of **Alva's Central School** will preside over Vidyarthisiri 2027, and **T.S. Nagabharana** will inaugurate it. [See the full line-up](/news/alvas-vidyarthisiri-2027-ts-nagabharana-vishnupriya).
 
-## Who can apply
+Students who love to speak, write and perform had **until 21 November** to apply to be **president of Alva's Vidyarthisiri 2027** — the student literature and culture conference organised by **Alva's Shikshana Prathishtana**, [Pingara reported](https://pingara.com/kannada-news/call-for-nominations-for-the-post-of-president-of-alvas-vidyathisiri/).
+
+## Who could apply
 
 **High school and PU students** from **Dakshina Kannada, Udupi and Kasaragod** districts with talent in **speech, literature and culture**.
 
-## How to apply
+## How students applied
 
-Send the following:
+Applicants sent:
 
 - A certificate from the **head of your school or college**
 - A short **self-introduction**
@@ -43,7 +49,7 @@ Send the following:
 
 ## How the president is chosen
 
-Shortlisted students will face a **written test**, an **impromptu speech** and an **interview** at **Alva's Vidyagiri campus** in the **last week of November**. The same process will choose the president of the conference's **student poetry session (kavigoshti)**.
+Shortlisted students faced a **written test**, an **impromptu speech** and an **interview** at **Alva's Vidyagiri campus** in the **last week of November**. The same process chose the president of the conference's **student poetry session (kavigoshti)**.
 
 ## Part of Nudisiri-Virasat 2027
 

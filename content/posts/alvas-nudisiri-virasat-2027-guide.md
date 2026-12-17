@@ -2,6 +2,7 @@
 title: "Alva's Nudisiri-Virasat 2027 Guide: Dates, Day-by-Day Programme and What Students Can Join"
 excerpt: "Everything you need to know about Alva's Nudisiri-Virasat 2027 in Moodbidri, 6–10 January — the theme, the guests, the student festivals and the Scouts and Guides Jamboree."
 date: 2026-11-16T11:10:00+05:30
+updated: 2026-12-12T11:15:00+05:30
 category: Culture
 tags: [alvas-nudisiri, alvas-virasat, alvas, culture, moodbidri, festival, students]
 image: /images/news/alvas-stage-dance.jpg
@@ -37,7 +38,7 @@ faqs:
 ## Day by day
 
 - **6 January — Virasat opens:** a cultural chariot procession, a Ganga Aarti by a troupe from Haridwar, and two Virasat Awards for eminent artistes in classical and folk traditions.
-- **8 January — Alva's Vidyarthisiri:** the student festival.
+- **8 January — Alva's Vidyarthisiri:** the student festival at the Na. D'Souza Auditorium, Vidyagiri, inaugurated by Kannada actor and director **T.S. Nagabharana** and presided over by **Vishnupriya** of Alva's Central School ([full line-up](/news/alvas-vidyarthisiri-2027-ts-nagabharana-vishnupriya)).
 - **9 January — Alva's Yuvasiri:** the youth festival.
 - **Nudisiri literary convention:** inaugurated by senior journalist **Vishweshwar Bhat** and presided over by literary critic **Narahalli Balasubrahmanya**.
 
