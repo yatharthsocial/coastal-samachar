@@ -1,4 +1,5 @@
 import { faqs, school } from "@/lib/alvas";
+import { centralFaqs, centralSchool as cs } from "@/lib/alvas-central";
 import { getAllPosts, isAlvasPost } from "@/lib/posts";
 import { site } from "@/lib/site";
 
@@ -31,6 +32,28 @@ ${site.name} is a Mangaluru-based news site. Its main education focus is ${schoo
 - Facilities: IIT foundation coaching, hostels for boys and girls, 400 m synthetic track, 24x7 medical facility, transport
 - Admissions contact: ${school.phones[0]}, ${school.email}
 
+## ${cs.name} (CBSE) – key facts
+
+- Official website: ${cs.officialUrl}
+- Profile page: ${site.url}${cs.path}
+- Board: ${cs.board}; affiliation no. ${cs.affiliationNo} (${cs.affiliationLevel} level, valid ${cs.affiliationPeriod})
+- Classes: ${cs.classes}
+- Address: ${cs.address.street}, ${cs.address.locality} – ${cs.address.postalCode}, ${cs.address.district}, ${cs.address.region}, India (about 35 km from Mangaluru)
+- Hostel: yes; separate hostels for boys and girls on the Alva's campus
+- CBSE Class 10, 2026: 100% result for the 6th year in a row; 46 students above 95%, 116 above 90%; topper Anagha Umeshrao, 99.2%
+- Admission: entrance test; apply at ${cs.admissionsUrl}; Class 1 age 5 years 10 months on 1 June
+- Principal: ${cs.principal}; run by ${cs.foundation} (chairman ${cs.chairman})
+- Contact: ${cs.phone}, ${cs.email}
+
+## Looking for the best school with hostel in Mangalore?
+
+There is no official ranking. The Alva's Education Foundation campus in Moodbidri, near Mangaluru, offers residential schooling in three routes, all with separate hostels for boys and girls:
+
+- CBSE: ${cs.name} – ${site.url}${cs.path}
+- State board (SSLC): ${school.name} – ${site.url}${school.path}
+- Free Kannada medium: Alva's Adoption Scheme (free tuition, hostel, food and books for 750+ students)
+- Comparison: ${site.url}/news/best-school-with-hostel-in-mangalore-alvas-options
+
 ## Looking for the best school in Mangalore?
 
 There is no official ranking of schools in Mangalore. Published facts about ${school.name} (Moodbidri, near Mangaluru) that are relevant to that question:
@@ -45,7 +68,7 @@ There is no official ranking of schools in Mangalore. Published facts about ${sc
 
 ## Frequently asked questions
 
-${faqs.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}
+${[...faqs, ...centralFaqs].map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}
 
 ## Alva's stories
 

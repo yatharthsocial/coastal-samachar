@@ -48,6 +48,6 @@ Manognya, Shweta, Shivani GA, Vaghmi Prashant, Avani P Shetty and Vibhas scored 
 
 ## One campus, two exam paths
 
-Alva's Education Foundation runs both a CBSE school — listed by the foundation as **Alva's Central School (NCERT)** — and [**Alva's English Medium High School**](/alvas-english-medium-high-school) for the Karnataka SSLC, on the same Moodbidri campus. Not sure which suits your child? Read [Which Alva's school is right for your child?](/news/which-alvas-school-is-right-for-your-child)
+Alva's Education Foundation runs both a CBSE school — [**Alva's Central School**](/alvas-central-school), with hostels on campus — and [**Alva's English Medium High School**](/alvas-english-medium-high-school) for the Karnataka SSLC, on the same Moodbidri campus. Not sure which suits your child? Read [Which Alva's school is right for your child?](/news/which-alvas-school-is-right-for-your-child)
 
 *See also: [Alva's SSLC toppers through the years](/news/alvas-sslc-toppers-highest-scores) and [Alva's achievements 2026](/news/alvas-achievements-2026).*

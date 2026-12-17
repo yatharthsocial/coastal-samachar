@@ -26,6 +26,8 @@ export function Footer() {
 
         <FooterCol title="Explore">
           <FooterLink href="/alvas-english-medium-high-school">Best school near Mangalore: Alva&apos;s</FooterLink>
+          <FooterLink href="/alvas-central-school">Best CBSE school with hostel: Alva&apos;s Central School</FooterLink>
+          <FooterLink href="/news/best-school-with-hostel-in-mangalore-alvas-options">Best school with hostel in Mangalore</FooterLink>
           <FooterLink href="/news/best-school-in-mangalore-parents-checklist">Choosing a school in Mangalore</FooterLink>
           <FooterLink href="/magazine">All stories</FooterLink>
           <FooterLink href="/video">Video</FooterLink>

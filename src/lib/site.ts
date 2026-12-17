@@ -9,12 +9,14 @@ export const site = {
     "Coastal Samachar is Mangaluru's education and culture news site — the best schools in Mangalore, Alva's English Medium High School and residential schooling, SSLC and II PUC results and toppers, Alva's Nudisiri-Virasat, and news from coastal Karnataka.",
   locale: "en_IN",
   email: "hello@coastalsamachar.com",
-  social: {
-    x: "https://x.com/",
-    facebook: "https://facebook.com/",
-    instagram: "https://instagram.com/",
-    youtube: "https://youtube.com/",
+  // Search engine ownership codes, set in Vercel environment variables.
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
+    bing: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION,
   },
+  // Add real profile URLs here (e.g. x: "https://x.com/coastalsamachar").
+  // They are shown in the footer and listed as sameAs in structured data.
+  social: {} as Record<string, string>,
 };
 
 // Order matters: it's the order shown in menus. Education is the main focus.

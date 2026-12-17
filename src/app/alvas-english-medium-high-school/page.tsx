@@ -214,7 +214,11 @@ export default function AlvasHighSchoolPage() {
               </table>
             </div>
             <p className="mt-3 text-[13px] text-muted">
-              There is no official ranking of schools in Mangalore. These are published results — read our{" "}
+              There is no official ranking of schools in Mangalore. These are published results. Prefer CBSE? See{" "}
+              <Link href="/alvas-central-school" className="font-semibold text-accent hover:underline">
+                Alva&apos;s Central School
+              </Link>{" "}
+              on the same campus, or read our{" "}
               <Link href="/news/best-school-in-mangalore-parents-checklist" className="font-semibold text-accent hover:underline">
                 parent&apos;s checklist for choosing the best school in Mangalore
               </Link>

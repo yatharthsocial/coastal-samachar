@@ -33,7 +33,7 @@ According to [Alva's Schools](https://alvasschools.com/), the campus has:
 - **[Alva's English Medium High School](/alvas-english-medium-high-school)** (Standards 8–10, SSLC)
 - **Kannada medium higher primary and high school**
 - **Alva's ICSE School**
-- **Alva's Central School** (NCERT)
+- [**Alva's Central School**](/alvas-central-school) (CBSE, Classes I–X, with hostel)
 
 ## Choosing between them
 

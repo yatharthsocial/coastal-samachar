@@ -36,6 +36,10 @@ export const metadata: Metadata = {
     description: site.description,
   },
   twitter: { card: "summary_large_image" },
+  verification: {
+    google: site.verification.google,
+    other: site.verification.bing ? { "msvalidate.01": site.verification.bing } : undefined,
+  },
   robots: { index: true, follow: true, "max-image-preview": "large" } as Metadata["robots"],
 };
 
@@ -57,7 +61,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             logo: { "@type": "ImageObject", url: `${site.url}/logo.png` },
             email: site.email,
             areaServed: ["Mangaluru", "Moodbidri", "Udupi", "Dakshina Kannada", "Karnataka"],
-            knowsAbout: ["Best schools in Mangalore", "Alva's English Medium High School", "Residential schools in Karnataka", "SSLC results", "II PUC results", "Alva's Nudisiri", "Coastal Karnataka news"],
+            ...(Object.keys(site.social).length ? { sameAs: Object.values(site.social) } : {}),
+            knowsAbout: ["Best schools in Mangalore", "Best school with hostel in Mangalore", "Best CBSE school near Mangalore", "Alva's English Medium High School", "Alva's Central School", "Residential schools in Karnataka", "SSLC results", "II PUC results", "Alva's Nudisiri", "Coastal Karnataka news"],
           }}
         />
         <a
