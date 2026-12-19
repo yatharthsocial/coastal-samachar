@@ -31,15 +31,12 @@ export default function Home() {
     ...politics.filter((p) => !hero.includes(p)),
     ...politics.filter((p) => hero.includes(p)),
   ].slice(0, 3);
-  // Alva's stories lead the Education Corner.
-  const eduAll = posts
-    .filter((p) => p.category === "Education" && !hero.includes(p))
-    .sort((a, b) => Number(isAlvasPost(b)) - Number(isAlvasPost(a)));
-  // Full rows of three look tidier than a lone card on the last row.
-  const education = eduAll.slice(0, Math.min(6, Math.floor(eduAll.length / 3) * 3 || eduAll.length));
-  const cultureEvents = posts
-    .filter((p) => (p.category === "Culture" || p.category === "Events") && !hero.includes(p))
-    .slice(0, 3);
+  // Education Corner: the newest education stories and Alva's student news
+  // (results, sports, events, culture), strictly newest first. `posts` is
+  // already sorted by date, so this always shows the latest news.
+  const education = posts.filter((p) => p.category === "Education" || isAlvasPost(p)).slice(0, 6);
+  // Newest first, so this section always shows current events.
+  const cultureEvents = posts.filter((p) => p.category === "Culture" || p.category === "Events").slice(0, 3);
 
   return (
     <main className="mx-auto flex w-full max-w-[1390px] flex-col gap-8 px-4 pb-10 pt-12 lg:flex-row lg:gap-[34px] lg:px-12">
