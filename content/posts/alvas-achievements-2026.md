@@ -2,7 +2,7 @@
 title: "Alva's Achievements 2026: SSLC, CBSE, II PUC State Rank, NEET, JEE, NDA, Athletics and Culture"
 excerpt: "A round-up of what students of Alva's schools and PU college in Moodbidri achieved in 2026 — in exams, sports and culture."
 date: 2026-11-12T13:10:00+05:30
-updated: 2026-12-10T11:15:00+05:30
+updated: 2026-12-19T09:10:00+05:30
 category: Education
 tags: [alvas-english-medium-high-school, alvas-school, alvas-pu-college, alvas-achievements, sslc, sports, culture]
 image: /images/news/alvas-exam-hall.jpg
@@ -29,6 +29,7 @@ faqs:
 
 - **State U-17 Athletics 2026 — overall champions.** Alva's School won **26 medals (11 gold, 8 silver, 7 bronze)** and both team titles at Kanteerava Stadium, Bengaluru. **12 athletes** qualified for the nationals. [Full results](/news/alvas-school-state-u17-athletics-champions-2026)
 - **South Zone Junior Athletics — 26 medals, 5 meet records.** [Read more](/news/alvas-athletes-26-medals-south-zone-junior-athletics)
+- **State PU Girls' Athletics — 11 medals (5 gold), 8 to nationals.** Alva's PU College at Vijayapura, December. [Read more](/news/alvas-pu-college-11-medals-state-pu-girls-athletics-2026)
 - **State Junior Ball Badminton — both titles.** Alva's College won the boys' and girls' championships in Channarayapatna (December). [Read more](/news/alvas-college-state-junior-ball-badminton-twin-titles)
 
 ## SSLC

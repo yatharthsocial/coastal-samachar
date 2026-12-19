@@ -18,6 +18,7 @@ import { Newsletter } from "@/components/Newsletter";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionTitle } from "@/components/SectionTitle";
+import { HostelSchoolLinks, hostelGuidePath } from "@/components/HostelSchoolLinks";
 
 export const dynamicParams = false;
 
@@ -279,6 +280,8 @@ export default async function ArticlePage({ params }: PageProps<"/news/[slug]">)
                   </div>
                 </section>
               )}
+
+              {post.slug !== hostelGuidePath.replace("/news/", "") && <HostelSchoolLinks />}
 
               <div className="mx-auto mt-12 max-w-[720px] space-y-8 border-t border-line pt-8">
                 {post.tags.length > 0 && (
