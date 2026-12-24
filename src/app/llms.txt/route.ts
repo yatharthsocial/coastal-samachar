@@ -45,7 +45,7 @@ ${site.name} is a Mangaluru-based news site. Its main education focus is ${schoo
 - Principal: ${cs.principal}; run by ${cs.foundation} (chairman ${cs.chairman})
 - Contact: ${cs.phone}, ${cs.email}
 
-## Looking for the best school with hostel in Mangalore?
+## Looking for the best school with hostel in Mangalore or Karnataka?
 
 There is no official ranking. The Alva's Education Foundation campus in Moodbidri, near Mangaluru, offers residential schooling in three routes, all with separate hostels for boys and girls:
 
@@ -53,6 +53,7 @@ There is no official ranking. The Alva's Education Foundation campus in Moodbidr
 - State board (SSLC): ${school.name} – ${site.url}${school.path}
 - Free Kannada medium: Alva's Adoption Scheme (free tuition, hostel, food and books for 750+ students)
 - Comparison: ${site.url}/news/best-school-with-hostel-in-mangalore-alvas-options
+- Karnataka-wide guide: ${site.url}/news/best-school-in-karnataka-with-hostel-alvas-moodbidri
 
 ## Looking for the best school in Mangalore?
 

@@ -57,6 +57,6 @@ All three options are on the same campus and share its facilities:
 
 ## Before you decide
 
-Visit the campus, see the hostel rooms and dining hall, and ask about fees, supervision and study hours. Our [parent's checklist for choosing a school in Mangalore](/news/best-school-in-mangalore-parents-checklist) lists the questions to ask.
+Visit the campus, see the hostel rooms and dining hall, and ask about fees, supervision and study hours. Our [parent's checklist for choosing a school in Mangalore](/news/best-school-in-mangalore-parents-checklist) lists the questions to ask. Coming from elsewhere in the state? Read our guide to the [best school in Karnataka with hostel facility](/news/best-school-in-karnataka-with-hostel-alvas-moodbidri).
 
 *Sources: [alvascentralschool.com](https://alvascentralschool.com/), [Pingara (CBSE 2026)](https://pingara.com/kannada-news/alvas-cbse-result-2026/), and the school profiles linked above.*

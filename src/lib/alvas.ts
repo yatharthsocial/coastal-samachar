@@ -38,6 +38,10 @@ export const seoKeywords = [
   "best school in Moodbidri",
   "best high school in Dakshina Kannada",
   "best SSLC school in Karnataka",
+  "best school in Karnataka with hostel",
+  "best residential school in Karnataka",
+  "best boarding school in Karnataka",
+  "best school in Karnataka with hostel facility",
   "best English medium school near Mangalore",
   "best CBSE school near Mangalore",
   "free education residential school Karnataka",
@@ -150,6 +154,10 @@ export const sslcHistory = [
 ];
 
 export const faqs = [
+  {
+    q: "Which is the best school in Karnataka with a hostel facility?",
+    a: "There is no official ranking. Alva's Education Foundation in Moodbidri, Dakshina Kannada, runs a residential campus worth comparing: Alva's English Medium High School (state board, 100% SSLC in 2026, best ever 624/625, 2nd in Karnataka) and Alva's Central School (CBSE, 100% Class 10 six years in a row) share a campus with separate hostels for boys and girls, a 24×7 medical facility and a 400 m synthetic track.",
+  },
   {
     q: "Which is the best school in Mangalore?",
     a: "There is no official ranking of schools in Mangalore. Alva's English Medium High School in Moodbidri, near Mangaluru, is on many parents' shortlists because of its published results: a 100% SSLC result in 2026 with 75 students above 600, a highest score of 624/625 (2nd in Karnataka, 2018), the State U-17 Athletics overall title in 2026, classes of up to 35 students, and hostels on campus.",

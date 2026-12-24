@@ -40,6 +40,9 @@ export const centralKeywords = [
   "best boarding school near Mangalore",
   "best CBSE school in Moodbidri",
   "best CBSE school in Dakshina Kannada",
+  "best CBSE school in Karnataka with hostel",
+  "best CBSE residential school in Karnataka",
+  "best school in Karnataka with hostel",
   "Alva's Central School",
   "Alva's Central School Moodbidri",
   "Alva's CBSE School",
@@ -80,6 +83,10 @@ export const centralFacts = [
 ];
 
 export const centralFaqs = [
+  {
+    q: "Which is the best CBSE school in Karnataka with a hostel?",
+    a: "There is no official ranking. Alva's Central School in Moodbidri (CBSE affiliation 830919, Classes I–X) is a residential option for families across Karnataka: it has hostel facilities on the Alva's Education Foundation campus, and in 2026 it recorded a 100% CBSE Class 10 result for the sixth year in a row, with 46 students above 95%.",
+  },
   {
     q: "Which is the best CBSE school in Mangalore with a hostel?",
     a: "There is no official ranking. Alva's Central School in Moodbidri, about 35 km from Mangaluru, is a CBSE school with hostel facilities on the Alva's Education Foundation campus. In 2026 it recorded a 100% CBSE Class 10 result for the sixth year in a row, with 46 students above 95% and 116 above 90%.",

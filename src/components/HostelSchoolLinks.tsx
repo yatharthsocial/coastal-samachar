@@ -4,6 +4,7 @@ import { school } from "@/lib/alvas";
 import { centralSchool } from "@/lib/alvas-central";
 
 export const hostelGuidePath = "/news/best-school-with-hostel-in-mangalore-alvas-options";
+export const karnatakaGuidePath = "/news/best-school-in-karnataka-with-hostel-alvas-moodbidri";
 
 /** Crawlable links to the Alva's school pages, shown under every article. */
 export function HostelSchoolLinks() {
@@ -21,7 +22,12 @@ export function HostelSchoolLinks() {
       </h2>
       <p className="mt-3 text-[14px] leading-relaxed text-white/70">
         The Alva&apos;s Education Foundation campus in Moodbidri, near Mangaluru, has separate hostels for boys and girls and
-        residential schooling in CBSE, the state board and a free Kannada-medium scheme.
+        residential schooling in CBSE, the state board and a free Kannada-medium scheme. Coming from elsewhere in the state?
+        Read our guide to the{" "}
+        <Link href={karnatakaGuidePath} className="font-semibold text-white underline underline-offset-4 hover:text-accent">
+          best school in Karnataka with hostel facility
+        </Link>
+        .
       </p>
       <ul className="mt-5 grid gap-3 text-[14px] sm:grid-cols-2">
         <li>
